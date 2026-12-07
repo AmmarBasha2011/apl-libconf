@@ -1,0 +1,20 @@
+{
+  "name": "libconf",
+  "package": "libconf",
+  "version": "1.0.0",
+  "title": "مكتبة libconf — مكتبة libconf للغة APL للغة APL",
+  "description": "مكتبة libconf للغة APL. كلمات عربية للغة APL تلف حزمة libconf.",
+  "entry": "libconf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libconf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libconf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libconf"
+}
