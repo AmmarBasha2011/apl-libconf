@@ -3,7 +3,7 @@
  "package": "libconf",
  "version": "1.0.0",
  "title": "مكتبة libconf للغة APL",
- "description": "مكتبة libconf للغة APL. كلمات عربية للغة APL تلف حزمة libconf.",
+ "description": "قراءة ملفات libconfig وكتابتها بأسماء عربية: القواميس ومعالجة أخطاء التحليل.",
  "entry": "libconf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
